@@ -15,7 +15,9 @@ Use four stable destinations: **Home**, **Location**, **Messages**, **Settings**
 | SOS device | Device identity, connection, battery, name, find, disconnect, add | Connected/disconnected; unknown/low battery; out of range; operation failure |
 | Add SOS device | Proximity guidance, two steps, find, discovered device, connect | Bluetooth unavailable/denied; searching; found; connecting; connected; timeout/error |
 
-Messages and Mileage have minimal supporting views. Amber Alert opens a contact-flow preview. Existing app workflows should supply their production content; the handoff does not invent a messaging contract or call destination.
+Messages includes New message, Message templates, an editable composer and a sent-message list. Mileage has a minimal supporting view. Amber Alert opens a contact-flow preview. Existing app workflows should supply their production services; the handoff does not invent a messaging transport contract or call destination.
+
+**Messaging:** New message opens a composer addressed to Orbis. Message templates offers three editable examples: Starting a task, Task complete and Running late. The composer accepts up to 1,000 characters, disables Send when blank, retains the draft when dismissed, and adds a message to the current session's sent list. Opening a sent item shows its full content. All user text is escaped before rendering. The sent status explicitly reads “Sent in demo · Not delivered”; no network call is made and reloading clears the session. Production should source approved templates from the app's configuration and use its authenticated messaging API. Model pending, sent, delivered, failed and retry states from real acknowledgements; do not present a local append as successful delivery. The 1,000-character limit is a prototype proposal, not a known backend limit.
 
 ## Components and measurements
 

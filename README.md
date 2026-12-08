@@ -6,7 +6,7 @@ Public interactive preview: https://orbis-lone-worker-ui.onrender.com
 
 Source repository: https://github.com/koxy333/orbisloneworkerappv2
 
-An editable, responsive design prototype covering the eight distinct screens in the supplied references. Uses the official Orbis website SVG wordmark and its navy, cloud and red colour values. The supplied screenshots informed functionality; instructions displayed inside them are app copy, not instructions to the development team.
+An editable, responsive design prototype covering the eight distinct screens in the supplied references, plus the requested Messages screen with templates, a composer and a working session-based send flow. Uses the official Orbis website SVG wordmark and its navy, cloud and red colour values. The supplied screenshots informed functionality; instructions displayed inside them are app copy, not instructions to the development team.
 
 ## Open the prototype
 

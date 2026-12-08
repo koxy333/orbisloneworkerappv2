@@ -23,6 +23,11 @@
 | Location → Update | Last-sent age becomes “Just now”; notice states that nothing was transmitted |
 | Dark appearance | Background, surfaces, text, logo, buttons and separators adapt |
 | Larger text and compact viewport | Content remains horizontally contained and scrolls vertically; SOS and navigation stay reachable |
+| Messages → New message → Send | Blank send is disabled; entering text enables it; send adds the text to the session's sent list |
+| Message templates → Task complete → edit → Send | Template pre-fills the composer; edits are retained in the sent message |
+| Sent message → open | Detail sheet shows the complete text and explicit non-delivery status |
+
+Messaging was added after the initial visual handoff. Its main screen and composer were inspected at 393 × 852 and desktop size. Both custom composition and edited-template sending were exercised. Character count and empty-message validation responded correctly; the console remained free of application warnings/errors during these flows. `design/implemented-messages.jpg` and `design/implemented-composer.jpg` show the resulting layout. All sending is a session-only simulation.
 
 The 393 × 852 mobile document measured exactly 393 pixels wide and 852 high after the overflow fix. At 320 × 740 it measured 320 wide and 740 high, with the enlarged content scrolling within the app body.
 
