@@ -1,0 +1,71 @@
+{
+  "name": "Orbis Protect Lone Worker",
+  "version": "1.0.0",
+  "units": { "native": "pt", "web": "CSS px" },
+  "brand": {
+    "navy": "#02233D",
+    "slate": "#374656",
+    "cloud": "#D5E2ED",
+    "websiteBackground": "#F4F4F4",
+    "red": "#FF0000",
+    "redSurface": "#D60000",
+    "successWebsite": "#0DA440"
+  },
+  "light": {
+    "background": "#F2F2F7",
+    "surface": "#FFFFFF",
+    "text": "#02233D",
+    "secondaryText": "#596574",
+    "separator": "#E5E7EB",
+    "accent": "#02233D",
+    "onAccent": "#FFFFFF",
+    "positive": "#16823B",
+    "amberText": "#C47500",
+    "timerRing": "#E79A17",
+    "destructive": "#D60000"
+  },
+  "dark": {
+    "background": "#0D1923",
+    "surface": "#182A3A",
+    "text": "#F4F4F4",
+    "secondaryText": "#B4C1CE",
+    "separator": "#304354",
+    "accent": "#D5E2ED",
+    "onAccent": "#02233D",
+    "positive": "#52CE7A",
+    "amberText": "#FFB642",
+    "destructive": "#D60000"
+  },
+  "type": {
+    "family": "System UI / SF Pro on Apple platforms",
+    "largeTitle": { "size": 34, "weight": 700, "lineHeight": 38 },
+    "title": { "size": 21, "weight": 700, "lineHeight": 26 },
+    "headline": { "size": 18, "weight": 600, "lineHeight": 23 },
+    "body": { "size": 17, "weight": 400, "lineHeight": 25 },
+    "button": { "size": 17, "weight": 600, "lineHeight": 22 },
+    "secondary": { "size": 14, "weight": 400, "lineHeight": 20 },
+    "caption": { "size": 13, "weight": 400, "lineHeight": 18 },
+    "timer": { "size": 54, "weight": 600, "monospacedDigits": true }
+  },
+  "spacing": [4, 8, 12, 16, 20, 24, 32, 40],
+  "layout": {
+    "referenceWidth": 393,
+    "referenceHeight": 852,
+    "screenGutter": 20,
+    "groupPadding": 16,
+    "minimumTouchTarget": 44,
+    "primaryControlHeight": 50,
+    "listRowMinimumHeight": 54,
+    "iconSize": 24,
+    "iconStroke": 1.8
+  },
+  "radius": { "group": 18, "button": 12, "sheet": 24 },
+  "motion": { "toggleMilliseconds": 150, "sosHoldProposalMilliseconds": 1500, "respectReduceMotion": true },
+  "source": "https://www.orbisprotect.com/",
+  "notes": [
+    "Use native semantic backgrounds and text styles in SwiftUI where possible.",
+    "The dark palette and safety semantic variants are app-specific design proposals, not an official Orbis brand manual.",
+    "Red surface is the website's accessible filled-button shade; retain FF0000 in the original logo dot.",
+    "The preview's larger-text option is illustrative; native Dynamic Type must be implemented and tested separately."
+  ]
+}
