@@ -1,5 +1,11 @@
 # Validation record
 
+## 9 December 2026 — one video device only
+
+Add video device now states “This will replace your existing video device” and “You can have only one video device.” The device overview repeats the one-device rule. When changing connection types, the discovery sheet identifies the existing camera and offers “Replace video device”. A successful connection assigns a single-entry device collection rather than appending another camera, and clears the previous stream state.
+
+Browser checks: cancelled USB-C replacement retained the original Osmo and a count of 1; confirmed USB-C replacement removed the Osmo and left a count of 1; replacing USB-C with Osmo again left a count of 1, zero USB-C entries and one Osmo entry. No browser warnings/errors observed. The 393 × 852 Add device screenshot includes the replacement warning. This supersedes the earlier multi-device behaviour described in historical validation records below.
+
 ## 9 December 2026 — video devices, SOS refinement and Shaun profile
 
 Added a video-device module and verified Settings → Video devices → selected camera. The preview uses a generated first-person body-worn image following the user's correction to the initial concept. The greeting and profile now read Shaun, with S initials.

@@ -6,7 +6,9 @@
 
 `prototype/video-devices.js` adds Settings → Video devices, a device list, USB-C and Osmo Nano Wi-Fi connection flows, a body-worn camera preview image, and per-device alarm settings. The setup remains inside Orbis; no separate camera app is launched by the interface.
 
-The initial device list contains a configured DJI Osmo Nano to make the camera settings reviewable immediately. Adding USB-C creates a second device. Reconnecting an existing connection type reuses the device entry rather than duplicating it. Selected-device settings persist in memory until reload or logout.
+The app permits exactly one configured video device. The initial view contains a DJI Osmo Nano to make the camera settings reviewable immediately. Add video device explicitly warns that the new camera will replace the existing device. The discovery confirmation names the camera being replaced when switching connection types. Connection commits replace the device collection with one entry, update the selection and clear the previous stream state. Cancelling setup leaves the original device unchanged. Reconnecting the same camera preserves its settings. Settings persist in memory until reload or logout.
+
+Native integration should commit a replacement only after the new camera's connection succeeds; a cancelled or failed setup must retain the previous device. The one-device limit applies regardless of connection type or the number of discovered cameras.
 
 The preview is an image, as requested, showing a first-person chest-mounted view through a warehouse corridor. It is generated artwork in `prototype/assets/body-worn-preview.png`; it is not a live camera capture. No playback button or false video timeline is displayed.
 
