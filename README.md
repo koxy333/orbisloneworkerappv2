@@ -6,7 +6,7 @@ Public interactive preview: https://orbis-lone-worker-ui.onrender.com
 
 Source repository: https://github.com/koxy333/orbisloneworkerappv2
 
-An editable, responsive design prototype covering the eight distinct screens in the supplied references, Messages with templates and a composer, and Video devices with USB-C / Osmo Wi-Fi setup, a body-worn preview image and alarm-stream settings. The profile is Shaun. Uses the official Orbis website SVG wordmark and its navy, cloud and red colour values. The supplied screenshots informed functionality; instructions displayed inside them are app copy, not instructions to the development team.
+An editable, responsive design prototype covering the eight distinct screens in the supplied references, Messages with templates and a composer, and Video device with USB-C / Osmo Wi-Fi setup, a body-worn preview image and alarm-stream settings. The profile is Shaun. Uses the official Orbis website SVG wordmark and its navy, cloud and red colour values. The supplied screenshots informed functionality; instructions displayed inside them are app copy, not instructions to the development team.
 
 ## Open the prototype
 
@@ -53,3 +53,4 @@ Use `prototype/` as the source of truth. The screen boards are visual concepts; 
 Apply these layouts to the existing application services. Retain the real app's approved escalation policy, timing, permissions, hardware protocols and operational requirements. A UI refresh does not change those rules. Confirm any changes to emergency activation/cancellation and detection settings with the product and monitoring teams before production release.
 
 The interaction timing used in this preview is a design proposal. Native delivery still needs backend states, permissions, offline behaviour, background execution, screen-reader testing and on-device validation. See `docs/implementation.md`.
+

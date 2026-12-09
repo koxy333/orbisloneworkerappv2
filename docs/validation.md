@@ -1,3 +1,7 @@
+## 9 December — SOS alignment and singular device wording
+
+Verified at 393 × 852: the bell/SOS heading and Hold to raise subtitle share the button centre (0 px offset). Subtitle is white. Changed app labels to Video device and Manage camera. JavaScript syntax and static build pass.
+
 # Validation record
 
 ## 9 December 2026 — one video device only
@@ -109,3 +113,4 @@ Compared the branded concept boards and the latest rendered home screenshot usin
 Core above-the-fold Home copy matches the branded concept: “Hi, Jack”, “Connected to Orbis”, shift card, “Safety tools”, “Amber Timer”, “Amber Alert”, “Fall detection”, “Mileage”, “SOS” and the four tabs. Extra copy is limited to prototype context outside the app and the documented simulation notices. No unrelated product claims or metrics added.
 
 The implementation was visually verified against the design direction with the differences listed above. No known clipping or unreadable text remained in the checked default light and dark layouts after fixes.
+

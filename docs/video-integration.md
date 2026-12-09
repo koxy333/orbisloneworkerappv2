@@ -4,7 +4,7 @@
 
 ## Delivered UI
 
-`prototype/video-devices.js` adds Settings → Video devices, a device list, USB-C and Osmo Nano Wi-Fi connection flows, a body-worn camera preview image, and per-device alarm settings. The setup remains inside Orbis; no separate camera app is launched by the interface.
+`prototype/video-devices.js` adds Settings → Video device, a device list, USB-C and Osmo Nano Wi-Fi connection flows, a body-worn camera preview image, and per-device alarm settings. The setup remains inside Orbis; no separate camera app is launched by the interface.
 
 The app permits exactly one configured video device. The initial view contains a DJI Osmo Nano to make the camera settings reviewable immediately. Add video device explicitly warns that the new camera will replace the existing device. The discovery confirmation names the camera being replaced when switching connection types. Connection commits replace the device collection with one entry, update the selection and clear the previous stream state. Cancelling setup leaves the original device unchanged. Reconnecting the same camera preserves its settings. Settings persist in memory until reload or logout.
 
@@ -51,3 +51,4 @@ Keep camera transport separate from the screens:
 Before choosing a camera, confirm USB video support for the actual camera, phone and iOS deployment target. A USB-C connector alone does not establish live-video compatibility. Validate camera Wi-Fi alongside the monitoring-service uplink, screen lock/background operation, reconnection, battery use, time limits and alarm cancellation with the existing safety architecture.
 
 No unofficial SDK code has been imported, no firmware has been modified, no permissions have been requested, and no physical device support is claimed by this handoff.
+
