@@ -1,5 +1,24 @@
 # Validation record
 
+## 9 December 2026 — final app presentation and red-alert hold
+
+Removed temporary demo/simulation wording from all app screens, dialogs, notices and accessibility labels, plus the mobile banner. The mock-up remains a local interaction model; it does not contact the monitoring service. Developer documentation retains that integration boundary.
+
+The red-alert control reads “Hold to raise red alert” and has a separate progress bar. Verified with real browser input:
+
+- A 350 ms hold releases without raising an alert; progress resets to zero.
+- A 1,800 ms pointer hold completes the 1,500 ms threshold and opens “Red alert activated”.
+- Captured the progress bar at 53% before release, then verified it reset without activation.
+- A full pointer hold on “Hold to cancel red alert” returns to Home.
+- A held Space key also completes the cancellation action.
+- Checked mobile layout at 393 × 852 with no document overflow.
+- Composed and sent a message; the visible status is “Sent” and feedback is “Message sent.”
+- Source scan found no demo, simulation or prototype wording in `prototype/app.js` or `prototype/index.html`. No browser warnings/errors observed in the checked flows.
+
+Current screenshots: `design/implemented-home.jpg`, `design/red-alert-progress.jpg`, `design/red-alert-active.jpg`, `design/implemented-messages.jpg`, `design/implemented-composer.jpg`. The concept boards and earlier dark-mode desktop image are historical design references; current source and screenshots take precedence.
+
+The records below describe the earlier 8 December version and are retained as change history.
+
 8 December 2026. Tested using the built-in browser against the dependency-free static build. This record concerns the design prototype, not native safety functionality.
 
 ## Environment
