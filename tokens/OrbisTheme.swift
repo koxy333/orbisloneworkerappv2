@@ -29,6 +29,7 @@ enum OrbisTheme {
         static let controlRadius: CGFloat = 12
         static let minimumTarget: CGFloat = 44
         static let controlHeight: CGFloat = 50
+        static let sosControlHeight: CGFloat = 64
         static let rowMinimumHeight: CGFloat = 54
     }
 }

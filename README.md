@@ -6,7 +6,7 @@ Public interactive preview: https://orbis-lone-worker-ui.onrender.com
 
 Source repository: https://github.com/koxy333/orbisloneworkerappv2
 
-An editable, responsive design prototype covering the eight distinct screens in the supplied references, plus the requested Messages screen with templates, a composer and a working session-based send flow. Uses the official Orbis website SVG wordmark and its navy, cloud and red colour values. The supplied screenshots informed functionality; instructions displayed inside them are app copy, not instructions to the development team.
+An editable, responsive design prototype covering the eight distinct screens in the supplied references, Messages with templates and a composer, and Video devices with USB-C / Osmo Wi-Fi setup, a body-worn preview image and alarm-stream settings. The profile is Shaun. Uses the official Orbis website SVG wordmark and its navy, cloud and red colour values. The supplied screenshots informed functionality; instructions displayed inside them are app copy, not instructions to the development team.
 
 ## Open the prototype
 
@@ -21,13 +21,16 @@ The prototype simulates all interactions in memory. Reloading resets it. It does
 | `prototype/index.html` | App shell and developer preview |
 | `prototype/styles.css` | Responsive layout, components, appearance and type variants |
 | `prototype/app.js` | Screen renderers, shared primitives, state and simulated interactions |
+| `prototype/video-devices.js` | USB-C / Osmo Wi-Fi setup, device settings and alarm-stream UI state |
 | `prototype/assets/orbis-logo.svg` | Original website vector paths; retains the red dot |
 | `prototype/assets/sos-button-concept.png` | Generated illustrative button asset; not a verified hardware photograph |
+| `prototype/assets/body-worn-preview.png` | Generated first-person body-worn camera preview image |
 | `design/core-screens.png` | Home, Amber Timer, Location, SOS active concepts |
 | `design/settings-and-devices.png` | Fall detection, Settings, SOS device, pairing concepts |
 | `tokens/design-tokens.json` | Brand, semantic, layout, typography and motion values |
 | `tokens/OrbisTheme.swift` | SwiftUI token bridge; integrate and compile in the native app |
 | `docs/implementation.md` | Components, states, native integration and accessibility |
+| `docs/video-integration.md` | Video flows, streaming controls and verified/unverified DJI SDK boundaries |
 | `docs/validation.md` | Verification record and visual comparison notes |
 | `docs/asset-sources.md` | Asset provenance and design references |
 | `build.mjs` | Dependency-free static build for Render |

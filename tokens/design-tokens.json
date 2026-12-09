@@ -22,7 +22,8 @@
     "positive": "#16823B",
     "amberText": "#C47500",
     "timerRing": "#E79A17",
-    "destructive": "#D60000"
+    "destructive": "#D60000",
+    "sosProgressFill": "#940000"
   },
   "dark": {
     "background": "#0D1923",
@@ -55,6 +56,7 @@
     "groupPadding": 16,
     "minimumTouchTarget": 44,
     "primaryControlHeight": 50,
+    "sosControlHeight": 64,
     "listRowMinimumHeight": 54,
     "iconSize": 24,
     "iconStroke": 1.8

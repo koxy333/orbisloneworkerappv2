@@ -7,7 +7,7 @@ const dist=join(root,'dist');
 mkdirSync(dist,{recursive:true});
 cpSync(join(root,'prototype'),dist,{recursive:true});
 const archive='orbis-developer-handoff.zip';
-const assets=['app.js','styles.css'];
+const assets=['app.js','video-devices.js','styles.css'];
 if(existsSync(join(root,archive))) {cpSync(join(root,archive),join(dist,archive));assets.push(archive);}
 let index=readFileSync(join(dist,'index.html'),'utf8');
 for (const asset of assets) {

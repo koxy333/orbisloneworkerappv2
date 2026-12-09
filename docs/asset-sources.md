@@ -11,6 +11,8 @@ Retrieved 8 December 2026.
 | SOS button render | Created with the built-in image-generation tool from the design concept; true-alpha PNG. Illustrative; not an approved hardware photo. |
 | Interface icons | Code-native SVG paths in `prototype/app.js`. Use native SF Symbols where available in the iOS app. |
 | Fonts | System stack; no Apple font binaries or commercial website fonts redistributed. |
+| Body-worn preview | Created with the built-in image-generation tool as a first-person chest-mounted warehouse view. Saved locally as `prototype/assets/body-worn-preview.png`. No external stock video is embedded or redistributed. |
+| Video-device concept board | Created with the built-in image-generation tool in the existing Orbis design system. The final implementation replaces its third-person preview with the user's requested body-worn perspective. |
 
 Design references:
 

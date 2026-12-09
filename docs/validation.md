@@ -1,5 +1,27 @@
 # Validation record
 
+## 9 December 2026 — video devices, SOS refinement and Shaun profile
+
+Added a video-device module and verified Settings → Video devices → selected camera. The preview uses a generated first-person body-worn image following the user's correction to the initial concept. The greeting and profile now read Shaun, with S initials.
+
+Checked in the in-app browser:
+
+- USB-C: Add video device → USB-C camera → Find camera → Connect camera; the connected USB-C view appeared. The Osmo-only trigger toggle was absent.
+- Osmo: Add video device → DJI Osmo Nano → Find Osmo Nano → Connect camera; returned to the connected Wi-Fi device view without opening another app.
+- Osmo triggering toggled on. Stream on alarm toggled off disabled the duration row; enabling it restored the row.
+- Timed duration rejected 0, accepted 2 minutes and saved it. Continuous mode hid the numeric field and saved “Continuous”.
+- Raised a red alert with Continuous selected: the alert view displayed Video streaming / Continuous. Stop video stream left the red alert active.
+- Raised a red alert with the USB-C camera's timed mode: the stream state displayed “5:00 remaining” and a running deadline. Hold cancellation returned Home and stopped the stream state.
+- SOS has its progress bar inside the button, main label SOS and white “Hold to raise” subtitle. Read the partial progress at 54% and confirmed the subtitle computed as rgb(255,255,255); release reset it.
+- Mobile at 393 × 852, and dark/larger text at 320 × 740: document width matched the viewport with no horizontal overflow. The preview image loaded at native width 1672 pixels. No temporary demo/prototype wording appeared.
+- No application console errors or warnings observed during these flows. JavaScript syntax checks passed for both source files.
+
+Visual comparison: the camera header, preview frame, two switch rows, duration row, connection selector, three-step Wi-Fi flow and duration segmented control follow `design/video-device-concept.png`. The requested body-worn image replaces the concept's third-person footage. A device-list screen, USB-C guide, connection result sheet and disconnected state extend the same components. The SOS label/subtitle and in-button fill follow the user's later instruction.
+
+The review found that a prior dark-mode selector coloured enabled in-app switches grey; corrected it to use the positive-state colour. Increased duration stepper targets to 44 pixels and used a darker red progress fill so white SOS text keeps its contrast during a hold.
+
+These checks cover the mock-up's local UI behaviour only. No physical device, SDK, Wi-Fi stream, USB capture, remote camera trigger or monitoring-service delivery was tested or implemented. Full timed-stream expiry, real iPhone keyboard/safe-area behaviour and native accessibility remain integration work. See `docs/video-integration.md`.
+
 ## 9 December 2026 — final app presentation and red-alert hold
 
 Removed temporary demo/simulation wording from all app screens, dialogs, notices and accessibility labels, plus the mobile banner. The mock-up remains a local interaction model; it does not contact the monitoring service. Developer documentation retains that integration boundary.
